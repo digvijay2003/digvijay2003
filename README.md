@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hey, I'm Digvijay 👋
 
-<!--
-**digvijay2003/digvijay2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build fast backends, event-driven microservices, and benchmarks that make frontier AI coding agents sweat.
 
-Here are some ideas to get you started:
+- 🔭 Currently scaling backend systems (Django, FastAPI, Node.js) and crafting applied-math & systems benchmarks for LLM agents.
+- ⚡ Fun fact: Once took a subscribed-feed SQL query from **69.6s down to 0.49s** (~140x faster).
+- 🛠️ **Core Stack:** `Python` · `TypeScript` · `Django` · `FastAPI` · `Node.js` · `PostgreSQL` · `Redis` · `RabbitMQ` · `Docker`
+- 🤖 **AI / LLM:** `LangGraph` · `LangSmith` · `RAG` · `Pinecone` · `Terminal-Bench`
+- 🏆 LeetCode Knight & 2★ CodeChef
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔗 Find me around
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/digvijay-singh-8b5495201)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:digupathania25@gmail.com)
