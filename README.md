@@ -24,7 +24,6 @@
 ### ⚡ About Me
 
 - 🔭 **Currently:** Scaling high-traffic backend microservices (Django, FastAPI, Node.js) and authoring applied-math & systems benchmarks for frontier AI coding agents.
-- 🚀 **Favorite flex:** Optimized a subscribed-feed SQL query from **69.6s down to 0.49s** (~140x faster).
 - 🧠 **Into:** Distributed systems, event-driven architecture, RAG pipelines, and breaking LLMs with hard evals.
 
 ---
