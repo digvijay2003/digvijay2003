@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
   <a href="https://github.com/digvijay2003">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Digvijay+Singh+%F0%9F%91%8B;Backend+Engineer+%7C+Python+%26+Node.js;Turning+70s+SQL+queries+into+0.49s+%E2%9A%A1;Building+benchmarks+that+make+AI+agents+sweat+%F0%9F%A4%96" alt="Typing SVG" />
@@ -68,4 +68,3 @@ A significant part of my engineering work happens in private GitLab repositories
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Terminal-Bench](https://img.shields.io/badge/Terminal--Bench-4F46E5?style=for-the-badge&logo=gnubash&logoColor=white)
-```
