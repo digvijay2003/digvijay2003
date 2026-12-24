@@ -1,12 +1,12 @@
 
 <div align="center">
   <a href="https://github.com/digvijay2003">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Digvijay+Singh+%F0%9F%91%8B;Backend+Engineer+%7C+Python+%26+Node.js;Turning+70s+SQL+queries+into+0.49s+%E2%9A%A1;Building+benchmarks+that+make+AI+agents+sweat+%F0%9F%A4%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Digvijay+Singh+%F0%9F%91%8B;Backend+Engineer+%7C+Python+%26+Node.js;Turning+70s+SQL+queries+into+0.49s+%E2%9A%A1; Building+benchmarks+that+make+AI+agents+sweat+%F0%9F%A4%96" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
-  <em>Building fast backends, event-driven microservices, and tough LLM agent benchmarks.</em>
+  <em> Building fast backends, event-driven microservices, and tough LLM agent benchmarks.</em>
 </p>
 
 <p align="center">
